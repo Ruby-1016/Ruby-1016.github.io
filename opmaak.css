@@ -1,5 +1,5 @@
 /* dit is voor de opmaak van de gehele website */
-<body> 
+body 
 {
             margin: 0;
             font-family: Arial, sans-serif;
@@ -89,5 +89,4 @@
             padding: 30px;
             margin-top: 40px;
         } 
-</body>
-
+        
