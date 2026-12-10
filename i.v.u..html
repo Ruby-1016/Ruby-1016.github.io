@@ -46,12 +46,9 @@
 
  main { display: flex;
         flex-wrap: wrap;
+        justify-content: space-between;
         gap: 60px;
         padding: 70px; }
-
- main > * { width: calc(50% - 30px); }
-
- main > *:last-child { width: 100%; }
 
  .tekst { width: calc(50% - 30px);
           color: #B0365A; }
@@ -61,7 +58,8 @@
          height: 430px;
          display: flex;
          align-items: center;
-         justify-content: center; }
+         justify-content: center;
+         margin-left: auto; }
 
  button { background-color: #B0365A;
          color: white;
