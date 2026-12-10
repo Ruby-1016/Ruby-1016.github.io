@@ -1,167 +1,158 @@
-<!DOCTYPE html> 
-<html> 
-<head>
-<title> Ruby </title>
-<style> 
+<!DOCTYPE html> <!-- Betekent dat dit een HTMl document is -->
+<html> <!-- Het begin van dit HTML document-->
 
-body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            color: #B0365A;
-        }
+<head> <!-- Bevat algemene informatie en instellingen van de pagina, wat je niet kan zien op de pagina -->
+    <title> Ruby </title> <!-- Deze titel versechint bovenaan het tabblad -->
+    <style> /* De style opent de eigen CSS-opmaak voor deze pagina*/
 
-        header {
-            padding: 50px;
-        }
+        /* Algemene instellingen voor de hele pagina */
+ body { margin: 0; /* Hierdoor worden standaard witte randen aan de buitenkant verwijderd */
+        font-family: Arial, sans-serif; /* Zorgt dat het lettertype Arial is */
+        color: #B0365A; }/* Geeft alle tekst een donkerroze kleur */
 
-        h1 {
-            font-size: 50px;
-        }
+        /* Opmaak voor de kop (header) bovenaan de pagina */
+ header { padding: 50px; }/* Zorgt voor ruimte rondom de titel */
 
-        nav {
-            background-color: #C46C82;
-            padding: 20px;
-        }
+        /* Opmaak voor de hoofdtitel */
+ h1 { font-size: 50px; }/* Zorgt ervoor dat de hoofdtitel 50 pixels groot wordt */
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-right: 30px;
-        }
-        .dropdown {
-            display: inline-block;
-            position: relative;
-            margin-right: 30px;
-        }
+        /* Opmaak voor de menuebalk */
+ nav { background-color: #C46C82; /* Geeft de menubalk een oudroze kleur */
+       padding: 20px; }/* Geeft ruimte aan de binnenkant van de menubalk */
 
-        .dropdown-content {
-            display: none; 
-            position: absolute;
-            background-color: #C46C82;
-            min-width: 160px;
-            box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
-            z-index: 1000;
-            top: 100%;
-            left: 0;
-        }
 
-        .dropdown-content a {
-            color: white;
-            padding: 12px 16px;
-            text-decoration: none;
-            display: block;
-            margin-right: 0;
-        }
+        /* Opmaak voor de kopjes/links in de inhoudbalk, oftewel menu */
+ nav a { color: white; /* Maakt de tekst van de kopjes/links wit */
+         text-decoration: none; /* Haalt het standaard onderstreepje onder links weg */
+         margin-right: 30px; }/* Zorgt voor afstand tussen de verschillende menu-items */
 
-        .dropdown-content a:hover {
-            background-color: #B0365A;
-        }
+        /* Container voor een dropdownmenu */
+ .dropdown { display: inline-block; /* Zorgt dat het dropdown-item netjes naast de andere links/kopjes blijft staan */
+             position: relative; /* Deze is nodig om het dropdwnmenu precies onder dit item te plaatsen */
+             margin-right: 30px; }/* Ruimte rechts van het dropdown-menu */
 
-        .dropdown:hover .dropdown-content {
-            display: block;
-        }
+        /* Het dropdownmenu zelf */
+ .dropdown-content { display: none; /* Verbergt het menu totdat je eroverheen gaat met je muis */
+                     position: absolute; /* Laat het menu over de rest van de pagina heen gaan */
+                     background-color: #C46C82; /* Achtergrondkleur van het uitklapmenu */
+                     min-width: 160px; /* Minimale breedte van het uitklapmenu */
+                     box-shadow: 0px 8px 16px rgba(0,0,0,0.2); /* Voegt een schaduw toe */
+                     z-index: 1000; /* Zorgt dat het menu boven foto's/tekst staat op de pagina */
+                     top: 100%; /* Plaatst het menu direct onder de hoofdlink/hoofdkop */
+                     left: 0; }/* Lijnt het menu links uit met de hoofdlink */
 
-        main {
-            display: flex;
-            gap: 60px;
-            padding: 70px;
-        }
+        /* kopjes/links binnen het uitklapmenu */
+ .dropdown-content a { color: white; /* Er is witte tekstkleur in de dropdownmenu */
+                       padding: 12px 16px; /* Dit is de ruimte rondom de titel in het stukje van de dropdownemnu */
+                       text-decoration: none; /* Geen onderstreping */
+                       display: block; /* Zet elke kopje op een nieuwe regel onder elkaar */
+                       margin-right: 0; }/* Verwijdert de rechtermarge van nav a */
 
-        .tekst {
-            width: 50%;
-        }
+        /* Kleurverandering als je met de muis over een kopje in het dropdownmenu beweegt */
+ .dropdown-content a:hover { background-color: #B0365A; }/* Hierdoor wordt de dropdownmenu donkeroze, zodra je over een kopje heengaat*/
 
-        .foto {
-            background-color: #F6D9DE;
-            width: 350px;
-            height: 430px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
+   /* Hierdoor wordt het dropdownmenu laten zien, zodra je er met je muis over heen gaat*/
+ .dropdown:hover .dropdown-content { display: block; }
 
-        button {
-            background-color: #B0365A;
-            color: white;
-            border: none;
-            padding: 15px 25px;
-            border-radius: 25px;
-        }
+        /* Opmaak voor het hoofdgedeelte (main) van de pagina */
+ main { display: flex; /* Zet de inhoud, tekst en foto, naast elkaar */
+        gap: 60px; /* Dit is de ruimte tussen de tekstkolom en de foto */
+        padding: 70px; }/* Dit is de ruimte rondom het hoofdgedeelte */
 
-        footer {
-            border-top: 1px solid #F0D3DA;
-            padding: 30px;
-        }
-            footer {
-            border-top: 1px solid #F0D3DA;
-            padding: 30px;
-            margin-top: 40px;
-        }
-       h2 {
-            font-size: 35px;
-         }
+        /* Opmaak voor het linker tekstblok */
+ .tekst { width: 50%; }/* Neemt de helft van de breedte in */
 
-        p {
-            font-size: 18px;
-         }
-         h3 {
-            font-size: 35px;
-         }
+        /* Opmaak voor een fotokader */
+ .foto { background-color: #F6D9DE; /* Zorgt dat het kader een lichtroze achtergrondkleur heeft */
+         width: 350px; /* Geeft de breedte van het kader aan */
+         height: 430px; /* Zorgt voor de hoogte van het kader */
+         display: flex; /* Centreert de inhoud met flexbox */
+         align-items: center; /* Centreert het fotokader verticaal */
+         justify-content: center; }/* Centreert het fotokader horizontaal */
 
-        p {
-    font-size: 18px;
-         }
-    </style>
-</head>
-<body>
-<header> <h1> Ruby </h1> </header>
-<nav>
-    <a href="index.html">Home</a>
-    <a href="i.v.u..html">Invoer - Verwerking - Uitvoer</a>
-    <a href="kleurmodellen.html">Kleurmodellen</a>
-    <a href="binairstelsel.html">Binair stelsel</a>
-     <div class="dropdown">
-        <a href="compressie.html" style="margin-right: 0;">Compressie</a>
-        <div class="dropdown-content">
-           <a href="lossy-loslesscompressie.html">lossy en lossless compressie</a>
-            <a href="bitmapafbeelding.html">bitmapafbeelding</a>
-            <a href="vectorafbeelding.html">vectorafbeelding</a>
-        </div>
-    </div>
-   <div class="dropdown">
-        <a href="ai.html">AI</a>
-        <div class="dropdown-content">
-            <a href="gebruik-ai.html">gebruik AI</a>
-            <a href="iphone.html">Iphone</a>
-            <a href="ai-artikel.html">AI artikel</a>
-        </div>
-    </div>
-</nav>
-<main>
-    <div class="tekst">
-        <h2>Over mij </h2>
-<p> Hallo, ik ben Ruby, ik ben 16 jaar en zit op het Vlietland college. voor het vak informatica
-    moet ik een website maken. Welkom op mijn website!
-</p>
- <h3>Vrije tijd</h3>
- <p>In mijn vrije tijd spreek ik graag met vriendinnen af, daarnaast sport ik ook vaak in de avonden.
-    Ook vind ik het leuk om te bakken. Naast dit alles vind ik het ook af en toe leuk en ontspannend om 
-    een rondje te lopen, en dan het liefste met een mooie zonsondergang.</p>
-    </div>
+        /* Opmaak voor knoppen */
+ button { background-color: #B0365A; /* Donkerroze achtergrond */
+          color: white; /* Witte tekst */
+          border: none; /* Geen standaard rand */
+          padding: 15px 25px; /* Binnenruimte van de knop */
+          border-radius: 25px; } /* Maakt de hoeken van de knop rond */
+    
+        /* Opmaak voor de footer onderaan de pagina */
+ footer { border-top: 1px solid #F0D3DA; /* Dit zorgt voor een dunne lichtroze lijn boven de footer */
+          padding: 30px; /* Dit is de ruimte aan de binnenkant */
+          margin-top: 40px; }/* Dit is de ruimte boven de footer */
 
-    <img src="ebd348a47025acf47ad8701b7dbffc93.jpg" alt="zonsondergang">
+ h2, h3 { font-size: 35px; } /* Dit bepaalt de lettergrootte van de tussenkopjes */
+
+ p { font-size: 18px; } /* Dit bepaalt de lettergrootte voor de tekst in de peragrafen */
         
-    </div>
-<footer id="informatie over mij"
-<h3>Informatie over mij</h3>
-<p>- Ruby ten Brinke </p>
-<p>- 16 jaar</p> 
-<p>- Vlietland college </p> 
-<p>Email:</p>
-<p>Ruby.ten.Brinke@vlietlandcollege.nl</p>  
+    </style> <!-- Hierdoor eindigt de CSS-opmaak van de pagina -->
+</head>
 
+<body> <!-- Begin van het zichtbare gedeelte van de website -->
 
-</main>
-</body>
-</html>
+    <!-- Bovenkant van de pagina met de hoofdtitel -->
+    <header> 
+        <h1> Ruby </h1> 
+    </header>
 
+    <!-- Dit is de inhoudsbalk, met alle pagina's waarop je kan klikken -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="i.v.u..html">Invoer - Verwerking - Uitvoer</a>
+        <a href="kleurmodellen.html">Kleurmodellen</a>
+        <a href="binairstelsel.html">Binair stelsel</a>
+        <!-- Dit is de eerste dropdownmenu van de pagina, onder compressie -->
+        <div class="dropdown">
+            <a href="compressie.html" style="margin-right: 0;">Compressie</a>
+            <div class="dropdown-content">
+                <a href="lossy-loslesscompressie.html">lossy en lossless compressie</a>
+                <a href="bitmapafbeelding.html">bitmapafbeelding</a>
+                <a href="vectorafbeelding.html">vectorafbeelding</a>
+            </div>
+        </div>
+        <!-- Dit is de tweede dropdownmenu van de pagina, onder AI -->
+        <div class="dropdown">
+            <a href="ai.html">AI</a>
+            <div class="dropdown-content">
+                <a href="gebruik-ai.html">gebruik AI</a>
+                <a href="iphone.html">Iphone</a>
+                <a href="ai-artikel.html">AI artikel</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dit is de hoofdinhoud van de pagina -->
+    <main>
+        <!-- Aan de linkerkant staan 2 tekstkopjes met daaronder tekst over mijzelf, wat hieronder staat -->
+        <div class="tekst">
+            <h2>Over mij</h2>
+            <p>
+                Hallo, ik ben Ruby, ik ben 16 jaar en zit op het Vlietland college. Voor het vak informatica
+                moet ik een website maken. Welkom op mijn website!
+            </p>
+
+            <h3>Vrije tijd</h3>
+            <p>
+                In mijn vrije tijd spreek ik graag met vriendinnen af, daarnaast sport ik ook vaak in de avonden.
+                Ook vind ik het leuk om te bakken. Naast dit alles vind ik het ook af en toe leuk en ontspannend om 
+                een rondje te lopen, en dan het liefste met een mooie zonsondergang.
+            </p>
+        </div>
+
+        <!-- Hierdoor kan een foto worden toegevoegd aan de website -->
+        <img src="ebd348a47025acf47ad8701b7dbffc93.jpg" alt="zonsondergang">
+    </main>
+
+    <!-- Deze tekt staat onder de footer, wat zich op de pagina aan de rechterkant bevind -->
+    <footer id="informatie over mij">
+        <h3>Informatie over mij</h3>
+        <p>- Ruby ten Brinke</p>
+        <p>- 16 jaar</p> 
+        <p>- Vlietland college</p> 
+        <p>Email:</p>
+        <p>Ruby.ten.Brinke@vlietlandcollege.nl</p>  
+    </footer>
+
+</body> <!-- Einde van het gedeelte die je kan zien -->
+</html> <!-- Betekent het einde van het HTML document-->
