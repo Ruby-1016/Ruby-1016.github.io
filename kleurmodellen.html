@@ -3,16 +3,87 @@
 <head> <link rel="stylesheet" type="text/css" href="opmaak.css"> </head>
 <title> Kleurmodellen </title>
 <style> 
- 
-     h2 {font-size: 35px; }
-      p { font-size: 18px;
-        line-height: 1.5; }
-     h3 {font-size: 35px; }
-      p {font-size: 18px; }
-    h4 {font-size: 25px; 
+body { margin: 0;
+       font-family: Arial, sans-serif;
+       color: #B0365A; }
+
+header { padding: 50px; }
+
+h1, h2, h3, p, a { color: #B0365A; }
+
+h1 { font-size: 50px; }
+
+nav { background-color: #C46C82;
+      padding: 20px; }
+
+nav a { color: white;
+        text-decoration: none;
+        margin-right: 30px; }
+
+.dropdown { display: inline-block;
+            position: relative;
+            margin-right: 30px; }
+
+.dropdown-content { display: none; 
+                    position: absolute;
+                    background-color: #C46C82;
+                    min-width: 160px;
+                    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+                    z-index: 1000;
+                    top: 100%;
+                    left: 0; }
+
+.dropdown-content a { color: white;
+                      padding: 12px 16px;
+                      text-decoration: none;
+                      display: block;
+                      margin-right: 0; }
+
+.dropdown-content a:hover { background-color: #B0365A; }
+
+.dropdown:hover .dropdown-content { display: block; }
+
+main { display: grid;
+       grid-template-columns: 1fr 1fr; 
+       gap: 60px;
+       padding: 70px;
+       align-items: start; }
+
+.tekst { width: 100%;
+         color: #B0365A; }
+
+main > *:nth-child(3),
+main > *:nth-child(4) { grid-column: 1 / -1; }
+
+main img, .foto { justify-self: center; }
+
+.foto { background-color: #F6D9DE;
+        width: 350px;
+        height: 430px;
+        display: flex;
+        align-items: center;
+        justify-content: center; }
+
+button { background-color: #B0365A;
+         color: white;
+         border: none;
+         padding: 15px 25px;
+         border-radius: 25px; }
+
+footer { border-top: 1px solid #F0D3DA;
+         padding: 30px;
+         margin-top: 40px;
+         color: #B0365A; }
+     
+   h2 { font-size: 35px; }
+   p { font-size: 18px;
+       line-height: 1.5; }
+   h3 { font-size: 35px; }
+   p { font-size: 18px; }
+   h4 { font-size: 25px; 
         margin-top: 0;
         margin-bottom: 5px; } 
-     p {font-size: 18px; }
+   p {  font-size: 18px; }
 
 </style>
 </head>
@@ -68,11 +139,12 @@ en <span style="color: yellow">geel</span>. Met deze kleuren kun
  je ook elke kleur maken buiten zwart om. Om zwart te creeëren wordt er zwart zelf 
 nog aan toegevoegd. Zo ontstaat er dan het CMYK-model.</p>
         </div>
-    </div>
+    <div>
 <h4>Uitleg video</h4>
 <p><a href="https://www.youtube.com/watch?v=wYz9fRjBvO4" target="_blank">https://www.youtube.com/watch?v=wYz9fRjBvO4</a>, Deze link leidt naar een kort uitlegfilmje over
     de 2 kleurmodellen, in dit filmpje wordt het goed en duidelijk uitgelegd wat beide kleurmodellen 
     inhouden en worden de 2 kleurmodellen vergeleken.</p>
+    </div>
 
     <div class="foto-container">
         <img src="rgb-cmyk-edited.webp" alt="Kleurmodellen foto">
