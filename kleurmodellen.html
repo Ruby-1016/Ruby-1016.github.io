@@ -43,26 +43,27 @@ nav a { color: white;
 
 .dropdown:hover .dropdown-content { display: block; }
 
-main { display: grid;
-       grid-template-columns: 1fr 1fr; 
-       gap: 60px;
-       padding: 70px;
-       align-items: start; }
+main {
+    display: flex;
+    flex-direction: column; /* Zet de 3 hoofdonderdelen netjes onder elkaar */
+    gap: 50px;
+    padding: 70px;
+}
 
-.tekst { width: 100%;
-         color: #B0365A; }
+.modellen-container {
+    display: flex; /* Zet RGB-model en CMY-model naast elkaar */
+    gap: 60px;
+    align-items: flex-start;
+}
 
-main > *:nth-child(3),
-main > *:nth-child(4) { grid-column: 1 / -1; }
+.modellen-container > div {
+    width: 50%; /* Geeft beide modellen precies de helft van de breedte */
+}
 
-main img, .foto { justify-self: center; }
-
-.foto { background-color: #F6D9DE;
-        width: 350px;
-        height: 430px;
-        display: flex;
-        align-items: center;
-        justify-content: center; }
+.foto-container {
+    display: flex;
+    justify-content: center; /* Zet het plaatje onderaan netjes in het midden */
+}
 
 button { background-color: #B0365A;
          color: white;
